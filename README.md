@@ -1,2 +1,1 @@
-# meta-frontend-capstone-react
-meta-frontend-capstone-react
+# My capstone project for the Meta Front-End Developer Professional Certificate
